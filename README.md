@@ -1,23 +1,23 @@
 # 💫 About Me:
 ## 🚀 About Me<br><br>
 
-🔭 I’m currently working as a DevOps Engineer at Reliance Jio, managing large-scale Kubernetes environments (200+ pods) and building reliable backend systems using Java and Spring Boot.<br><br>
+🔭 I’m currently working as a DevOps Engineer at Reliance Jio, managing Kubernetes clusters (200+ pods) and building scalable backend systems using Java and Spring Boot.<br><br>
 
-⚡ I specialize in **CI/CD pipelines, zero-downtime deployments, and scalable microservices architectures**.<br><br>
+⚡ I specialize in CI/CD pipelines, zero-downtime deployments, and high-availability systems at scale.<br><br>
 
-🤝 I’m looking to collaborate on **backend and cloud-native projects involving Kubernetes, Kafka, and distributed systems**.<br><br>
+🤝 I’m interested in backend engineering and cloud-native systems involving Java, Spring Boot, Kafka, and distributed architectures.<br><br>
 
-🛠️ I focus on improving **system reliability, deployment automation, and performance optimization at scale**.<br><br>
+🛠️ I focus on improving system reliability, deployment automation, and performance optimization.<br><br>
 
-🌱 Currently exploring **advanced system design, backend engineering, and cloud architecture**.<br><br>
+🌱 Currently learning advanced system design and backend architecture.<br><br>
 
-💬 Ask me about **Kubernetes, CI/CD, Docker, Java, Spring Boot, Kafka, and DevOps practices**.<br><br>
+💬 Ask me about Kubernetes, CI/CD, Docker, Java, Spring Boot, Kafka, and DevOps practices.<br><br>
 
 ⚡ Fun fact: I enjoy automating systems and building infrastructure that scales seamlessly 🚀
 
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/khushbu-agrawal) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khushbu-agrawal-977651213/) 
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:khushbuagrawal8169@gmail.com) 
 
 
@@ -39,16 +39,17 @@
 
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=USERNAME&theme=dark&hide_border=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=USERNAME&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&theme=dark&layout=compact)
+![](https://github-readme-stats.vercel.app/api?username=khushbu2610&theme=dark&hide_border=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=khushbu2610&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=khushbu2610&theme=dark&layout=compact)
 
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=USERNAME&theme=radical&margin-w=4)
+![](https://github-profile-trophy.vercel.app/?username=khushbu2610&theme=radical&margin-w=4)
 
 
 ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=USERNAME&limit=5&theme=default_repocard)
+![](https://github-contributor-stats.vercel.app/api?username=khushbu2610&limit=5&theme=default_repocard)
 
 ---
+[![](https://visitcount.itsvg.in/api?id=khushbu2610&icon=0&color=0)](https://visitcount.itsvg.in)

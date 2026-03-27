@@ -39,9 +39,11 @@
 
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=khushbu2610&theme=dark&hide_border=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=khushbu2610&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=khushbu2610&theme=dark&layout=compact)
+![Khushbu's GitHub stats](https://github-readme-stats.vercel.app/api?username=khushbu2610&show_icons=true&theme=radical)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=khushbu2610&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=khushbu2610&layout=compact&theme=radical)
 
 
 ## 🏆 GitHub Trophies
